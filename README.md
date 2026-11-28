@@ -1,6 +1,6 @@
-<p align="center"><img src="https://shaksresearch.netlify.app/assets/shaks-mark.svg" width="72" alt="SHAKS"></p>
+<p align="center"><img src="https://shaksresearch.netlify.app/assets/shaks-mark.svg" width="72" alt="SHAKS Research"></p>
 
-<h1 align="center">SHAKS</h1>
+<h1 align="center">SHAKS Research</h1>
 <p align="center"><b>Your Research, Done Properly.</b></p>
 
 SHAKS takes you from an idea to an IEEE conference paper, an IEEE journal article or an Indian
