@@ -27,6 +27,8 @@ jobs:
               text = `Thank you for rating SHAKS, @${who}. It really helps.`;
             } else if (labels.includes('published')) {
               text = `Congratulations, @${who}! 🎉 Once checked, it joins the Published wall on the SHAKS page.`;
+            } else if (labels.includes('grievance')) {
+              text = `Thank you for raising this, @${who}. It is read by K R Vaishak, who replies here.`;
             } else {
               text = `Thank you, @${who}.`;
             }

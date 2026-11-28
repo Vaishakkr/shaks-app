@@ -17,7 +17,7 @@ jobs:
             const want = [
               ['bug', 'D73A4A', 'Something does not work'], ['idea', '2563EB', 'A suggestion'],
               ['rating', 'F59E0B', 'Milestone rating'], ['published', '16A34A', 'Published with SHAKS'],
-              ['approved', '0B1F3B', 'Checked; shown on the website'], ['new', 'EDEDED', 'Not yet read'],
+              ['approved', '0B1F3B', 'Checked; shown on the website'], ['new', 'EDEDED', 'Not yet read'], ['grievance', 'B60205', 'A grievance'],
               ['planned', '7C3AED', 'On the roadmap'], ['done', '0E8A16', 'Released'],
               ['rating-1','FDE68A',''],['rating-2','FDE68A',''],['rating-3','FDE68A',''],['rating-4','FDE68A',''],['rating-5','FDE68A','']];
             for (const [name, color, description] of want) {
