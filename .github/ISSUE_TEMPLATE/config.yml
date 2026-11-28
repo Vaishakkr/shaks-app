@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/Vaishakkr/shaks-app/discussions/categories/q-a
+    about: How do I…? Is SHAKS right for my paper? Ask here.
+  - name: Install help
+    url: https://github.com/Vaishakkr/shaks-app/blob/main/INSTALL.md
+    about: Windows "Run anyway", macOS "Open Anyway", first start.

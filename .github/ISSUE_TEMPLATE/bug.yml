@@ -1,0 +1,39 @@
+name: Something does not work
+description: Tell us what went wrong. The app fills in your version and system.
+labels: [bug, new]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. Please do not paste text from your research; describe what happened instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: I pressed Build PDF and …
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: 1. Open a conference paper  2. …
+  - type: input
+    id: version
+    attributes:
+      label: SHAKS version
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Computer
+  - type: textarea
+    id: report
+    attributes:
+      label: Error report (from SHAKS, if any)
+      render: text
+  - type: textarea
+    id: system
+    attributes:
+      label: System details (Help → Copy system details)
+      render: text

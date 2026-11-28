@@ -1,0 +1,37 @@
+name: Thank and sort
+
+# Every new issue gets a thank-you that fits what it is, and the labels used to sort it.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  thank:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const labels = issue.labels.map(l => l.name);
+            const who = issue.user.login;
+            let text;
+            if (labels.includes('bug')) {
+              text = `Thank you, @${who}. Every report is read. If SHAKS can be fixed, the fix arrives as an update and "What's new" says so.`;
+            } else if (labels.includes('idea')) {
+              text = `Thank you for the idea, @${who}. Ideas are read and grouped every week; if many people ask for the same thing, it moves up the roadmap.`;
+            } else if (labels.includes('rating')) {
+              text = `Thank you for rating SHAKS, @${who}. It really helps.`;
+            } else if (labels.includes('published')) {
+              text = `Congratulations, @${who}! 🎉 Once checked, it joins the Published wall on the SHAKS page.`;
+            } else {
+              text = `Thank you, @${who}.`;
+            }
+            await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number, body: text });
+            if (labels.includes('rating')) {
+              const m = (issue.body || '').match(/### Rating\s+(\d)/);
+              if (m) await github.rest.issues.addLabels({ ...context.repo, issue_number: issue.number, labels: [`rating-${m[1]}`] });
+            }

@@ -1,0 +1,33 @@
+name: Rate SHAKS
+description: A quick rating after a milestone (first PDF, first Form 2).
+labels: [rating]
+body:
+  - type: dropdown
+    id: rating
+    attributes:
+      label: Rating
+      options: ["5", "4", "3", "2", "1"]
+    validations:
+      required: true
+  - type: input
+    id: milestone
+    attributes:
+      label: Milestone
+  - type: textarea
+    id: comment
+    attributes:
+      label: Anything to add? What was best, what was hardest?
+  - type: input
+    id: version
+    attributes:
+      label: SHAKS version
+  - type: input
+    id: os
+    attributes:
+      label: Computer
+  - type: checkboxes
+    id: testimonial
+    attributes:
+      label: Testimonial
+      options:
+        - label: You may quote my comment on the SHAKS website with my GitHub name.

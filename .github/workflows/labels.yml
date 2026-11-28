@@ -1,0 +1,26 @@
+name: Labels
+
+# Creates the labels the issue forms and the website use. Run once by hand after creating the repository.
+on:
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const want = [
+              ['bug', 'D73A4A', 'Something does not work'], ['idea', '2563EB', 'A suggestion'],
+              ['rating', 'F59E0B', 'Milestone rating'], ['published', '16A34A', 'Published with SHAKS'],
+              ['approved', '0B1F3B', 'Checked; shown on the website'], ['new', 'EDEDED', 'Not yet read'],
+              ['planned', '7C3AED', 'On the roadmap'], ['done', '0E8A16', 'Released'],
+              ['rating-1','FDE68A',''],['rating-2','FDE68A',''],['rating-3','FDE68A',''],['rating-4','FDE68A',''],['rating-5','FDE68A','']];
+            for (const [name, color, description] of want) {
+              try { await github.rest.issues.createLabel({ ...context.repo, name, color, description }); }
+              catch (e) { await github.rest.issues.updateLabel({ ...context.repo, name, color, description }); }
+            }
