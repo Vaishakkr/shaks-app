@@ -1,4 +1,4 @@
-<p align="center"><img src="https://shaks.netlify.app/assets/shaks-mark.svg" width="72" alt="SHAKS"></p>
+<p align="center"><img src="https://shaksresearch.netlify.app/assets/shaks-mark.svg" width="72" alt="SHAKS"></p>
 
 <h1 align="center">SHAKS</h1>
 <p align="center"><b>Your Research, Done Properly.</b></p>
