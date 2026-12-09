@@ -1,0 +1,34 @@
+name: Published with SHAKS
+description: Your paper was accepted or published, or your patent filed. Add it to the Published wall.
+labels: [published]
+body:
+  - type: markdown
+    attributes:
+      value: Congratulations! Only what you write here is shown, and only if you tick the box below.
+  - type: input
+    id: title
+    attributes:
+      label: Title of the paper or patent
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Conference, journal or patent office
+    validations:
+      required: true
+  - type: input
+    id: doi
+    attributes:
+      label: DOI or link (if published)
+  - type: input
+    id: version
+    attributes:
+      label: SHAKS version
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Permission
+      options:
+        - label: You may show this title, venue and link, with my GitHub name, on the SHAKS Published wall.
+          required: true

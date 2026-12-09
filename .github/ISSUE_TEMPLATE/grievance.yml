@@ -1,0 +1,21 @@
+name: Grievance
+description: Something about SHAKS Research you think is unfair or wrong (licence, privacy, conduct). Read by K R Vaishak.
+labels: [grievance, new]
+body:
+  - type: markdown
+    attributes:
+      value: Please do not include personal details of other people. You will get a reply here.
+  - type: textarea
+    id: grievance
+    attributes:
+      label: What is the grievance?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would put it right?
+  - type: input
+    id: version
+    attributes:
+      label: SHAKS version (if it is about the app)

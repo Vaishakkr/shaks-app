@@ -1,0 +1,29 @@
+name: An idea for SHAKS
+description: Something SHAKS should do, or do better.
+labels: [idea, new]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      placeholder: It would help if SHAKS could …
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you
+  - type: input
+    id: version
+    attributes:
+      label: SHAKS version
+  - type: input
+    id: os
+    attributes:
+      label: Computer
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Credit
+      options:
+        - label: If this is built, you may thank me by my GitHub name in "What's new".
