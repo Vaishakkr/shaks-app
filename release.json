@@ -1,0 +1,13 @@
+{
+  "version": "0.9.7",
+  "label": "Beta 1",
+  "assets": {
+    "linux": "https://github.com/Vaishakkr/shaks-app/releases/download/v0.9.7/shaks_0.9.7_amd64.deb",
+    "mac": "https://github.com/Vaishakkr/shaks-app/releases/download/v0.9.7/SHAKS-macOS.dmg",
+    "windows": "https://github.com/Vaishakkr/shaks-app/releases/download/v0.9.7/SHAKS-Setup.exe"
+  },
+  "links": {
+    "report": "https://github.com/Vaishakkr/shaks-app/issues/new?template=bug.yml",
+    "ideas": "https://github.com/Vaishakkr/shaks-app/issues/new?template=idea.yml"
+  }
+}
